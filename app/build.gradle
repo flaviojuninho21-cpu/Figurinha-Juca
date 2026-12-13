@@ -1,0 +1,5 @@
+plugins { id 'com.android.application' }
+android { namespace 'com.stickerju'; compileSdk 35
+ defaultConfig { applicationId 'com.stickerju'; minSdk 26; targetSdk 32; versionCode 1; versionName '1.0-beta' }
+}
+dependencies { implementation 'androidx.core:core:1.15.0'; implementation 'com.google.mlkit:segmentation-selfie:16.0.0-beta6' }
