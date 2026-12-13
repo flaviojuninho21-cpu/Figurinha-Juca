@@ -3,3 +3,5 @@ android { namespace 'com.stickerju'; compileSdk 35
  defaultConfig { applicationId 'com.stickerju'; minSdk 26; targetSdk 32; versionCode 1; versionName '1.0-beta' }
 }
 dependencies { implementation 'androidx.core:core:1.15.0'; implementation 'com.google.mlkit:segmentation-selfie:16.0.0-beta6' }
+ dependencies { implementation platform('org.jetbrains.kotlin:kotlin-bom:1.8.22') }
+configurations.configureEach { resolutionStrategy.force 'org.jetbrains.kotlin:kotlin-stdlib:1.8.22', 'org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.8.22', 'org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.8.22' }
